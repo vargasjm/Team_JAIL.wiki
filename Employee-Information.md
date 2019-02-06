@@ -1,6 +1,6 @@
 Employee Information Specifics
 
-ALL ACCESS
+**ALL ACCESS**
 
 -Name
 
@@ -11,7 +11,7 @@ ALL ACCESS
 -Email?
 
 
-EMPLOYER ACCESS
+**EMPLOYER ACCESS**
 
 -Employee ID
 
