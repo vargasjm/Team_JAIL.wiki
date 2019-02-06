@@ -1,19 +1,21 @@
 Employee Information Specifics
 
-EMPLOYER ACCESS 
+ALL ACCESS
 -Name
 
--Phone number
+-Phone Number
 
--Email
+-Schedule
+
+-Email?
+
+
+EMPLOYER ACCESS
+-Employee ID
+
+-Wage
+
+-Email?
 
 -Address?
 
--Birthday?
-
--Employee ID
--schedule?
--wage
-
-EMPLOYEE ACCESS
--
