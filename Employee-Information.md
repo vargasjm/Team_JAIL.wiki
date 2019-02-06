@@ -1,6 +1,7 @@
 Employee Information Specifics
 
 ALL ACCESS
+
 -Name
 
 -Phone Number
@@ -11,6 +12,7 @@ ALL ACCESS
 
 
 EMPLOYER ACCESS
+
 -Employee ID
 
 -Wage
